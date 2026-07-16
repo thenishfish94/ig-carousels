@@ -2,76 +2,78 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>5 morning habits — Canva import</title>
+<title>Midwestern Haikus — Canva import</title>
 <style>
   :root {
-    --bg: #1a1a1a; --fg: #f5f5f0; --accent: #e8543d;
-    --font-display: Georgia, 'Times New Roman', serif;
+    --white: #FFFFFF; --rose: #AC6969; --ink: #1D1D1F;
+    --primary: #E7302A; --ink-on-primary: #222222;
+    --font-display: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
     --font-body: -apple-system, Helvetica, Arial, sans-serif;
   }
   * { box-sizing: border-box; margin: 0; }
   body { background: #333; }
-  .page { width: 1080px; height: 1350px; position: relative; overflow: hidden; background: var(--bg); color: var(--fg); font-family: var(--font-body); }
+  .page { width: 1080px; height: 1350px; position: relative; overflow: hidden; font-family: var(--font-body); }
+  .wordmark { position: absolute; top: 72px; left: 72px; font-size: 24px; letter-spacing: 0.14em; text-transform: lowercase; font-weight: 700; }
   .safe-zone { position: absolute; inset: 72px; display: flex; flex-direction: column; justify-content: center; }
-  .label { font-size: 26px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 24px; }
-  h1 { font-family: var(--font-display); font-size: 84px; line-height: 1.1; margin-bottom: 28px; font-weight: 700; max-width: 900px; }
-  p.support { font-size: 32px; line-height: 1.4; opacity: 0.85; max-width: 850px; }
-  .footer { position: absolute; bottom: 72px; left: 72px; right: 72px; font-size: 24px; opacity: 0.6; }
-  .cta { font-size: 30px; color: var(--accent); font-weight: 600; }
 </style>
 </head>
 <body>
 
-  <div class="page" data-document-role="page" data-label="Slide 1: Hook">
+  <!-- Slide 1: Title -->
+  <div class="page" data-document-role="page" data-label="Slide 1: Title" style="background:var(--white);color:var(--ink);">
+    <div class="wordmark">midwestern haikus</div>
     <div class="safe-zone">
-      <div class="label">Mornings</div>
-      <h1>5 morning habits that actually change your day</h1>
-      <p class="support">Not another 5am routine. Just the parts that work.</p>
+      <div style="font-size:24px;letter-spacing:0.12em;text-transform:uppercase;color:var(--rose);font-weight:600;margin-bottom:28px;">This week's story</div>
+      <div style="width:88px;height:6px;background:var(--rose);margin-bottom:32px;"></div>
+      <h1 style="font-family:var(--font-display);font-size:86px;line-height:1.12;font-weight:700;max-width:900px;margin:0;">[Anchor story title goes here]</h1>
     </div>
-    <div class="footer">swipe →</div>
+    <div style="position:absolute;bottom:72px;left:72px;right:72px;display:flex;justify-content:space-between;font-size:22px;opacity:0.55;">
+      <span>Issue No. [XX]</span><span>swipe →</span>
+    </div>
   </div>
 
-  <div class="page" data-document-role="page" data-label="Slide 2: Point one">
+  <!-- Slide 2: Quote -->
+  <div class="page" data-document-role="page" data-label="Slide 2: Quote" style="background:var(--rose);color:var(--white);">
+    <div class="wordmark" style="opacity:0.9;">midwestern haikus</div>
+    <div style="position:absolute;top:150px;left:72px;font-family:var(--font-display);font-size:220px;line-height:1;color:rgba(255,255,255,0.22);">&ldquo;</div>
     <div class="safe-zone">
-      <div class="label">01</div>
-      <h1>Don't check your phone for the first 20 minutes</h1>
-      <p class="support">Your nervous system needs a slow start, not a dopamine sprint.</p>
+      <blockquote style="font-family:var(--font-display);font-size:62px;line-height:1.28;font-weight:700;margin:0 0 40px 0;max-width:880px;">[Key quote or idea pulled from this week's anchor story.]</blockquote>
+      <div style="font-size:24px;letter-spacing:0.08em;text-transform:uppercase;opacity:0.85;">— from "[Anchor story title]"</div>
     </div>
-    <div class="footer">@youraccount</div>
   </div>
 
-  <div class="page" data-document-role="page" data-label="Slide 3: Point two">
+  <!-- Slide 3: Track -->
+  <div class="page" data-document-role="page" data-label="Slide 3: Track" style="background:var(--white);color:var(--ink);">
+    <div class="wordmark">midwestern haikus</div>
     <div class="safe-zone">
-      <div class="label">02</div>
-      <h1>Get sunlight within 30 minutes of waking</h1>
-      <p class="support">It resets your circadian clock better than caffeine does.</p>
+      <div style="font-size:24px;letter-spacing:0.12em;text-transform:uppercase;color:var(--primary);font-weight:700;margin-bottom:28px;">Track of the week</div>
+      <div style="font-family:var(--font-display);font-size:70px;line-height:1.15;font-weight:700;margin-bottom:16px;max-width:880px;">[Track title]</div>
+      <div style="font-size:32px;opacity:0.6;margin-bottom:56px;">[Artist name]</div>
+      <div style="display:flex;align-items:flex-end;gap:8px;height:90px;">
+        <span style="display:block;width:10px;height:30%;background:var(--primary);border-radius:3px;"></span>
+        <span style="display:block;width:10px;height:60%;background:var(--primary);border-radius:3px;"></span>
+        <span style="display:block;width:10px;height:100%;background:var(--primary);border-radius:3px;"></span>
+        <span style="display:block;width:10px;height:45%;background:var(--primary);border-radius:3px;"></span>
+        <span style="display:block;width:10px;height:80%;background:var(--primary);border-radius:3px;"></span>
+        <span style="display:block;width:10px;height:35%;background:var(--primary);border-radius:3px;"></span>
+        <span style="display:block;width:10px;height:65%;background:var(--primary);border-radius:3px;"></span>
+        <span style="display:block;width:10px;height:50%;background:var(--primary);border-radius:3px;"></span>
+        <span style="display:block;width:10px;height:90%;background:var(--primary);border-radius:3px;"></span>
+        <span style="display:block;width:10px;height:40%;background:var(--primary);border-radius:3px;"></span>
+      </div>
     </div>
-    <div class="footer">@youraccount</div>
   </div>
 
-  <div class="page" data-document-role="page" data-label="Slide 4: Point three">
+  <!-- Slide 4: CTA -->
+  <div class="page" data-document-role="page" data-label="Slide 4: Subscribe CTA" style="background:var(--primary);color:var(--ink-on-primary);">
+    <div class="wordmark">midwestern haikus</div>
     <div class="safe-zone">
-      <div class="label">03</div>
-      <h1>Move your body before you feed your mind</h1>
-      <p class="support">Five minutes of stretching beats ten minutes of scrolling in bed.</p>
-    </div>
-    <div class="footer">@youraccount</div>
-  </div>
-
-  <div class="page" data-document-role="page" data-label="Slide 5: Point four">
-    <div class="safe-zone">
-      <div class="label">04</div>
-      <h1>Write down the one thing that actually matters today</h1>
-      <p class="support">Not the ten things on your list. The one.</p>
-    </div>
-    <div class="footer">@youraccount</div>
-  </div>
-
-  <div class="page" data-document-role="page" data-label="Slide 6: Closing">
-    <div class="safe-zone">
-      <h1>Save this for tomorrow morning.</h1>
-      <p class="support">You won't remember all five at 7am. That's what saving is for.</p>
-      <div class="cta" style="margin-top:32px;">@youraccount · follow for more</div>
+      <h1 style="font-family:var(--font-display);font-size:84px;line-height:1.12;font-weight:700;margin:0 0 28px 0;max-width:850px;">New issue, every week.</h1>
+      <p style="font-size:32px;line-height:1.4;opacity:0.85;max-width:780px;margin:0 0 56px 0;">A story, a quote worth sitting with, and a song to go with it.</p>
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <div style="font-size:30px;font-weight:700;">→ Subscribe: [newsletter URL]</div>
+        <div style="font-size:30px;font-weight:700;">→ Follow @[handle]</div>
+      </div>
     </div>
   </div>
 
